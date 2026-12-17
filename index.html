@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EletroTurbo | Credenciada CEMIG — Ligação Nova Urbana e Rural, Alteração de Carga e Titularidade</title>
+  <meta name="description" content="Empresa credenciada CEMIG especializada em ligação de energia nova urbana e rural, alteração de carga e troca de titularidade. Descomplicamos todo o processo para você. WhatsApp: (37) 99819-9744." />
+  <meta name="theme-color" content="#090A0C" />
+
+  <!-- Google Fonts: Space Grotesk + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Design System & Animations -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-obsidian text-white antialiased selection:bg-crimson selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Energy Grid Glow & Custom Cursor -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+  </div>
+
+  <!-- Top Energy Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- =====================================================================
+       SECTION 1: HERO ARCHITECTURAL WHITE CARD ON OBSIDIAN CANVAS
+       ===================================================================== -->
+  <header class="hero-wrapper">
+    <div class="hero-card">
+      <!-- Subtle Blueprint Grid Inside White Hero -->
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+      <!-- Floating Obsidian Pill Navigation -->
+      <nav class="floating-nav" aria-label="Navegação Principal">
+        <div class="nav-links-group nav-links-left">
+          <a href="#sobre" class="nav-link">Sobre Nós</a>
+          <a href="#servicos" class="nav-link">Serviços</a>
+        </div>
+
+        <a href="#topo" class="nav-brand-pill" aria-label="EletroTurbo - Página Inicial">
+          <img src="assets/logo-eletroturbo.png" alt="Logo EletroTurbo Credenciada CEMIG" class="nav-logo-img" />
+        </a>
+
+        <div class="nav-links-group nav-links-right">
+          <a href="#simulador" class="nav-link">Simulador</a>
+          <a href="#diferenciais" class="nav-link">Diferenciais</a>
+          <a href="https://wa.me/5537998199744?text=Ol%C3%A1%20EletroTurbo!%20Gostaria%20de%20solicitar%20atendimento%20para%20servi%C3%A7o%20CEMIG." target="_blank" rel="noopener noreferrer" class="nav-cta-pill">
+            <span class="pulse-dot"></span>
+            WhatsApp
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer-inner">
+          <a href="#sobre" class="mobile-nav-link">Sobre Nós</a>
+          <a href="#servicos" class="mobile-nav-link">Serviços CEMIG</a>
+          <a href="#simulador" class="mobile-nav-link">Simulador de Ligação</a>
+          <a href="#diferenciais" class="mobile-nav-link">Por Que a EletroTurbo</a>
+          <a href="#depoimentos" class="mobile-nav-link">Avaliações</a>
+          <a href="https://wa.me/5537998199744?text=Ol%C3%A1%20EletroTurbo!%20Quero%20descomplicar%20minha%20liga%C3%A7%C3%A3o%20de%20energia%20CEMIG." target="_blank" rel="noopener noreferrer" class="btn-crimson w-full justify-center mt-4">
+            Falar no WhatsApp (37) 99819-9744
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Main Stage -->
+      <div id="topo" class="hero-stage">
+        <!-- Headline Row with Kinetic Spark Accents -->
+        <div class="hero-headline-row">
+          <svg class="hero-spark-left reveal-hero" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <g stroke="#D62128" stroke-width="2.6" stroke-linecap="round">
+              <line x1="32" y1="6" x2="32" y2="20" />
+              <line x1="32" y1="44" x2="32" y2="58" />
+              <line x1="6" y1="32" x2="20" y2="32" />
+              <line x1="44" y1="32" x2="58" y2="32" />
+              <line x1="13.6" y1="13.6" x2="23.5" y2="23.5" />
+              <line x1="40.5" y1="40.5" x2="50.4" y2="50.4" />
+              <line x1="50.4" y1="13.6" x2="40.5" y2="23.5" />
+              <line x1="23.5" y1="40.5" x2="13.6" y2="50.4" />
+              <line x1="22" y1="8" x2="26.5" y2="21" />
+              <line x1="37.5" y1="43" x2="42" y2="56" />
+              <line x1="8" y1="42" x2="21" y2="37.5" />
+              <line x1="43" y1="26.5" x2="56" y2="22" />
+            </g>
+          </svg>
+
+          <div class="hero-title-wrap">
+            <div class="hero-kicker reveal-hero">
+              <span class="kicker-badge">CREDENCIADA CEMIG</span>
+              <span class="kicker-sep">•</span>
+              <span class="kicker-text">ENERGIA URBANA &amp; RURAL</span>
+            </div>
+            <h1 class="hero-h1 reveal-hero">
+              Descomplicamos sua<br />
+              <span>Nova Energia</span> com Agilidade
+            </h1>
+          </div>
+
+          <svg class="hero-burst-right reveal-hero" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M8 24H26M12 13L28 19M12 35L28 29" stroke="#D62128" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- 3-Column Hero Composition -->
+        <div class="hero-grid">
+          <!-- Left Editorial Column -->
+          <div class="hero-col-left reveal-hero">
+            <div class="hero-quote-mark" aria-hidden="true">
+              <svg width="26" height="20" viewBox="0 0 26 20" fill="none">
+                <path d="M2 18L10 2M14 18L22 2" stroke="#D62128" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="hero-subcopy">
+              Da análise técnica à energia ligada no seu imóvel. Realizamos <strong>ligação nova urbana e rural</strong>, <strong>alteração de carga</strong> e <strong>troca de titularidade</strong> com padrão técnico homologado CEMIG e zero dor de cabeça.
+            </p>
+            <div class="hero-left-actions">
+              <a href="#simulador" class="btn-outline-pill">
+                Simular Meu Padrão
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <!-- Hand-drawn connector arrow -->
+            <svg class="hero-curved-arrow" viewBox="0 0 110 80" fill="none" aria-hidden="true">
+              <path d="M18 10C5 34 26 56 46 44C58 36 44 22 36 32C28 42 52 72 96 64" stroke="#121417" stroke-width="2" stroke-linecap="round"/>
+              <path d="M88 57L98 64L90 73" stroke="#121417" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <!-- Center Subject Cutout + Overlapping Action Pills -->
+          <div class="hero-col-center reveal-hero">
+            <div class="hero-halo-ring" aria-hidden="true"></div>
+            <div class="hero-portrait-frame">
+              <img src="assets/images/hero-engineer.jpg" alt="Engenheiro especialista EletroTurbo credenciada CEMIG" class="hero-portrait-img" />
+            </div>
+
+            <div class="hero-floating-pills">
+              <a href="https://wa.me/5537998199744?text=Ol%C3%A1%20EletroTurbo!%20Preciso%20de%20uma%20liga%C3%A7%C3%A3o%20nova%20de%20energia%20(Urbana%20ou%20Rural)." target="_blank" rel="noopener noreferrer" class="btn-crimson magnetic-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" fill="currentColor"/></svg>
+                Solicitar Ligação Agora
+              </a>
+              <a href="#servicos" class="btn-obsidian magnetic-btn">
+                Ver Serviços CEMIG
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Authority Column -->
+          <div class="hero-col-right reveal-hero">
+            <div class="hero-stars" aria-label="5 estrelas de excelência">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <div class="hero-stat-title">Padrão CEMIG</div>
+            <div class="hero-stat-sub">Aprovação Técnica Ágil<br />Urbano &amp; Rural</div>
+
+            <div class="hero-contact-chip">
+              <span class="chip-label">Atendimento Direto</span>
+              <a href="https://wa.me/5537998199744" target="_blank" rel="noopener noreferrer" class="chip-phone">
+                (37) 99819-9744
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         SECTION 2: KPI / AUTHORITY METRICS BAR
+         =================================================================== -->
+    <section class="metrics-section" aria-label="Indicadores de Confiança">
+      <div class="container">
+        <div class="metrics-bar reveal-up">
+          <div class="metric-item">
+            <div class="metric-value"><span class="counter" data-target="100">100</span>%</div>
+            <div class="metric-label">Conformidade Normas<br />ND-5.1 &amp; ND-5.2 CEMIG</div>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <div class="metric-value">Urbano &amp; Rural</div>
+            <div class="metric-label">Cobertura Completa<br />Residencial, Comercial e Fazenda</div>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <div class="metric-value"><span class="counter" data-target="4">4</span> Soluções</div>
+            <div class="metric-label">Ligação Nova, Carga<br />e Troca de Titularidade</div>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <div class="metric-value">Zero</div>
+            <div class="metric-label">Burocracia ou Filas<br />Você Fala Direto no WhatsApp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: ABOUT / BENTO EDITORIAL ("DESCOMPLICAMOS A BUROCRACIA")
+         =================================================================== -->
+    <section id="sobre" class="about-section">
+      <div class="container">
+        <div class="about-header reveal-up">
+          <h2 class="section-heading">
+            Descomplicamos a Burocracia:<br />
+            <span>Energia Ligada</span> no Seu Imóvel
+          </h2>
+          <p class="section-lead">
+            Tentar aprovar um padrão elétrico ou pedir uma ligação rural sem assessoria credenciada pode gerar reprovações de vistoria, gastos extras e meses de espera. A <strong>EletroTurbo</strong> assume toda a jornada técnica e documental junto à CEMIG para você ligar sua energia com tranquilidade.
+          </p>
+        </div>
+
+        <div class="about-bento-grid">
+          <!-- Left Wide Photo Bento -->
+          <div class="bento-photo-card bento-wide reveal-up">
+            <div class="bento-corner-spark" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M14 0L17.5 10.5L28 14L17.5 17.5L14 28L10.5 17.5L0 14L10.5 10.5L14 0Z" fill="#D62128"/>
+              </svg>
+            </div>
+            <img src="assets/images/bento-office.jpg" alt="Equipe de engenharia EletroTurbo analisando projetos elétricos CEMIG" class="bento-img" />
+            <div class="bento-img-overlay"></div>
+            <div class="bento-crimson-ribbon">
+              <div>
+                <span class="ribbon-eyebrow">CREDENCIADA CEMIG</span>
+                <p class="ribbon-title">PROJETOS, PADRÕES &amp; HOMOLOGAÇÃO COMPLETA</p>
+              </div>
+              <a href="https://wa.me/5537998199744?text=Ol%C3%A1!%20Quero%20saber%20como%20funciona%20a%20aprova%C3%A7%C3%A3o%20de%20projeto%20CEMIG%20com%20a%20EletroTurbo." target="_blank" rel="noopener noreferrer" class="ribbon-arrow" aria-label="Conversar sobre projetos CEMIG">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 15L15 5M15 5H7M15 5V13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait Bento -->
+          <div class="bento-photo-card bento-tall reveal-up">
+            <img src="assets/images/bento-grid.jpg" alt="Rede elétrica de distribuição rural e urbana padrão CEMIG" class="bento-img" />
+            <div class="bento-img-overlay"></div>
+            <!-- Hand-drawn Crimson Energy Sketch Accent -->
+            <div class="bento-doodle-badge" aria-hidden="true">
+              <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+                <path d="M48 14L28 46H44L38 74L60 40H44L48 14Z" stroke="#D62128" stroke-width="2.6" stroke-linejoin="round"/>
+                <path d="M22 20L16 14M66 20L72 14M18 42H10M78 42H70" stroke="#D62128" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="bento-tall-caption">
+              <span class="tall-tag">URBANO &amp; RURAL</span>
+              <p>Atuação técnica completa em loteamentos, residências, galpões comerciais, sítios e propriedades rurais.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: INTERACTIVE SERVICES BENTO HUB ("NOSSOS SERVIÇOS")
+         =================================================================== -->
+    <section id="servicos" class="services-section">
+      <div class="container">
+        <div class="services-bento-shell reveal-up">
+          <!-- Left Vertical Accent Tab (Matches Reference Image) -->
+          <div class="services-side-tab" aria-hidden="true">
+            <span>O QUE FAZEMOS</span>
+          </div>
+
+          <div class="services-inner">
+            <div class="services-header">
+              <div>
+                <h2 class="services-title">
+                  Nossos <span class="title-highlight-pill">Serviços</span>
+                </h2>
+                <p class="services-subtitle">
+                  Soluções especializadas para quem precisa ligar, ampliar ou regularizar energia junto à CEMIG sem perder tempo. Clique em cada serviço para ver detalhes.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-workspace">
+              <!-- Column 1: Interactive 01-04 List -->
+              <div class="services-list" role="tablist" aria-label="Lista de Serviços EletroTurbo">
+                <button class="service-tab active" role="tab" aria-selected="true" data-service="urbana">
+                  <div class="tab-left">
+                    <span class="tab-num">01</span>
+                    <span class="tab-name">Ligação Nova Urbana</span>
+                  </div>
+                  <span class="tab-arrow">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </button>
+
+                <button class="service-tab" role="tab" aria-selected="false" data-service="rural">
+                  <div class="tab-left">
+                    <span class="tab-num">02</span>
+                    <span class="tab-name">Ligação Nova Rural</span>
+                  </div>
+                  <span class="tab-arrow">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </button>
+
+                <button class="service-tab" role="tab" aria-selected="false" data-service="carga">
+                  <div class="tab-left">
+                    <span class="tab-num">03</span>
+                    <span class="tab-name">Alteração de Carga</span>
+                  </div>
+                  <span class="tab-arrow">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </button>
+
+                <button class="service-tab" role="tab" aria-selected="false" data-service="titularidade">
+                  <div class="tab-left">
+                    <span class="tab-num">04</span>
+                    <span class="tab-name">Troca de Titularidade</span>
+                  </div>
+                  <span class="tab-arrow">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </button>
+              </div>
+
+              <!-- Column 2: Dynamic Visual & Technical Breakdown Card -->
+              <div class="service-preview-card">
+                <img src="assets/images/service-meter.jpg" alt="Técnico credenciado inspecionando medidor padrão CEMIG" class="service-preview-bg" />
+                <div class="service-preview-gradient"></div>
+                <div id="service-detail-panel" class="service-preview-content">
+                  <span id="srv-badge" class="srv-badge">NORMAS CEMIG ND-5.1</span>
+                  <h3 id="srv-title" class="srv-title">Ligação Nova Urbana</h3>
+                  <p id="srv-desc" class="srv-desc">
+                    Ligação completa para casas, prédios, comércios e obras novas em área urbana. Dimensionamos o padrão monofásico, bifásico ou trifásico ideal e cuidamos da solicitação até o medidor instalado.
+                  </p>
+                  <ul id="srv-bullets" class="srv-bullets">
+                    <li>Orientação completa de padrão e aterramento</li>
+                    <li>Abertura e acompanhamento de protocolo CEMIG</li>
+                    <li>Vistoria aprovada sem retrabalho</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Column 3: Stacked Mini Action Cards (Matches Reference Image) -->
+              <div class="service-action-stack">
+                <div class="mini-card-dark">
+                  <p class="mini-card-kicker">Não sabe qual padrão ou documentação precisa?</p>
+                  <a href="#simulador" class="mini-card-link">
+                    <span>Simular agora</span>
+                    <span class="circle-icon-dark">
+                      <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </a>
+                </div>
+
+                <div class="mini-card-crimson">
+                  <p class="mini-card-kicker-light">Pronto para dar entrada na sua solicitação hoje com credenciada CEMIG?</p>
+                  <a id="srv-wa-btn" href="https://wa.me/5537998199744?text=Ol%C3%A1%20EletroTurbo!%20Gostaria%20de%20contratar%20o%20servi%C3%A7o%20de%20Liga%C3%A7%C3%A3o%20Nova%20Urbana%20CEMIG." target="_blank" rel="noopener noreferrer" class="mini-card-cta">
+                    <span>Solicitar Serviço</span>
+                    <span class="circle-icon-white">
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: BOLD STATEMENT DIVIDER ("AGILIDADE + HOMOLOGAÇÃO + SEGURANÇA")
+         =================================================================== -->
+    <section class="statement-band" aria-label="Pilares EletroTurbo">
+      <div class="container">
+        <div class="statement-inner reveal-up">
+          <span>Agilidade</span>
+          <svg class="spark-sep" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 0L16 10L26 13L16 16L13 26L10 16L0 13L10 10L13 0Z" fill="#D62128"/></svg>
+          <span>Homologação</span>
+          <svg class="spark-sep" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M13 0L16 10L26 13L16 16L13 26L10 16L0 13L10 10L13 0Z" fill="#D62128"/></svg>
+          <span>Energia Ligada</span>
+        </div>
+        <div class="statement-line">
+          <span class="statement-diamond">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: INTERACTIVE CEMIG SERVICE & LOAD ESTIMATOR ("SIMULADOR")
+         =================================================================== -->
+    <section id="simulador" class="simulator-section">
+      <div class="container">
+        <div class="simulator-card reveal-up">
+          <div class="simulator-header">
+            <div>
+              <span class="sim-eyebrow">DIAGNÓSTICO INTERATIVO GRATUITO</span>
+              <h2 class="sim-title">Monte Sua Solicitação em <span>30 Segundos</span></h2>
+              <p class="sim-subtitle">Selecione seu cenário abaixo para ver a recomendação técnica e enviar seu pedido já estruturado direto para nossa equipe no WhatsApp.</p>
+            </div>
+            <div class="sim-status-badge">
+              <span class="pulse-dot"></span>
+              Especialistas Online
+            </div>
+          </div>
+
+          <div class="simulator-grid">
+            <!-- Interactive Controls -->
+            <div class="sim-controls">
+              <div class="sim-field-group">
+                <label class="sim-label">1. Onde fica o imóvel?</label>
+                <div class="sim-options-row" data-group="location">
+                  <button type="button" class="sim-chip active" data-value="Área Urbana (Casa / Comércio)">Área Urbana</button>
+                  <button type="button" class="sim-chip" data-value="Área Rural (Sítio / Fazenda / Chácara)">Área Rural</button>
+                  <button type="button" class="sim-chip" data-value="Indústria / Galpão / Obra">Obra / Galpão</button>
+                </div>
+              </div>
+
+              <div class="sim-field-group">
+                <label class="sim-label">2. Qual serviço CEMIG você precisa?</label>
+                <div class="sim-options-row" data-group="service">
+                  <button type="button" class="sim-chip active" data-value="Ligação Nova de Energia">Ligação Nova</button>
+                  <button type="button" class="sim-chip" data-value="Alteração / Aumento de Carga">Alteração de Carga</button>
+                  <button type="button" class="sim-chip" data-value="Troca de Titularidade">Troca de Titularidade</button>
+                </div>
+              </div>
+
+              <div class="sim-field-group">
+                <label class="sim-label">3. Previsão de fase / equipamentos:</label>
+                <div class="sim-options-row" data-group="phase">
+                  <button type="button" class="sim-chip active" data-value="Monofásico (Uso residencial básico)">Monofásico</button>
+                  <button type="button" class="sim-chip" data-value="Bifásico (Chuveiro, ar-condicionado, cozinha)">Bifásico</button>
+                  <button type="button" class="sim-chip" data-value="Trifásico (Motores, bombas, comércio ou solar)">Trifásico</button>
+                  <button type="button" class="sim-chip" data-value="Preciso de orientação técnica">Não sei ainda</button>
+                </div>
+              </div>
+
+              <div class="sim-field-group">
+                <label for="sim-city" class="sim-label">4. Cidade / Região ou Nome (opcional):</label>
+                <input id="sim-city" type="text" class="sim-input" placeholder="Ex: Divinópolis - Centro / Rural" maxlength="80" />
+              </div>
+            </div>
+
+            <!-- Live Technical Summary Output -->
+            <div class="sim-output">
+              <div class="sim-output-top">
+                <span class="sim-output-tag">RESUMO TÉCNICO PRONTO</span>
+                <h3 id="sim-rec-title" class="sim-rec-title">Ligação Nova — Padrão Urbano CEMIG</h3>
+                <p id="sim-rec-desc" class="sim-rec-desc">
+                  Ideal para imóveis urbanos que ainda não possuem medição ativa. Evitamos reprovações na vistoria conferindo padrão, caixa, disjuntor e documentação antes do protocolo.
+                </p>
+
+                <div class="sim-checklist-box">
+                  <div class="sim-checklist-title">Checklist básico para agilizar:</div>
+                  <ul id="sim-checklist" class="sim-checklist">
+                    <li>RG e CPF (ou CNPJ + Contrato Social)</li>
+                    <li>Comprovante de propriedade / posse ou locação</li>
+                    <li>Localização exata / referência de postes vizinhos</li>
+                  </ul>
+                </div>
+              </div>
+
+              <a id="sim-whatsapp-cta" href="https://wa.me/5537998199744" target="_blank" rel="noopener noreferrer" class="btn-crimson w-full justify-center sim-submit-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.011c0 1.76.46 3.48 1.335 4.996L2 22l5.115-1.34a9.97 9.97 0 004.916 1.298h.004c5.52 0 10.01-4.49 10.01-10.011C22.045 6.49 17.555 2 12.031 2zm5.826 14.23c-.246.693-1.43 1.326-1.978 1.404-.495.071-1.124.101-1.815-.118-.419-.133-.957-.31-1.646-.608-2.895-1.25-4.787-4.171-4.932-4.365-.145-.193-1.178-1.568-1.178-2.991 0-1.422.746-2.121 1.01-2.411.265-.289.578-.362.771-.362.193 0 .386.002.555.01.178.009.417-.068.653.498.246.59.836 2.038.91 2.183.072.145.12.313.024.506-.096.193-.145.313-.29.482-.144.169-.304.377-.434.506-.145.145-.296.302-.127.591.169.289.75 1.238 1.611 2.005 1.107.988 2.04 1.295 2.33 1.44.289.145.458.12.627-.073.169-.193.723-.843.916-1.132.193-.29.386-.241.651-.145.265.097 1.688.796 1.977.941.289.145.482.217.554.337.072.121.072.699-.174 1.392z"/></svg>
+                Enviar Diagnóstico no WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: WHITE BENTO CARDS GRID ("POR QUE ESCOLHER A ELETROTURBO")
+         =================================================================== -->
+    <section id="diferenciais" class="differentials-section">
+      <div class="container">
+        <div class="diff-header reveal-up">
+          <h2 class="services-title">
+            Por que escolher <span class="title-highlight-pill">a EletroTurbo</span>
+          </h2>
+          <a href="https://wa.me/5537998199744?text=Ol%C3%A1!%20Quero%20atendimento%20especializado%20da%20EletroTurbo." target="_blank" rel="noopener noreferrer" class="btn-white-pill">
+            Falar com Especialista
+            <span class="circle-icon-crimson">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- 6 Crisp White Cards on Obsidian (Mirrors "Meet the Team" 2x3 Grid) -->
+        <div class="diff-grid">
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L4 6V12C4 17 7.4 21.5 12 22.8C16.6 21.5 20 17 20 12V6L12 2Z" stroke="currentColor" stroke-width="2"/><path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Credenciada CEMIG</h3>
+                <span class="diff-card-sub">Autorização &amp; Normas Oficiais</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Atuamos estritamente dentro das normas técnicas da concessionária para garantir segurança jurídica, elétrica e aprovação ágil.
+            </p>
+          </article>
+
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 21H21M5 21V7L13 3V21M13 11L19 14V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Urbano &amp; Rural</h3>
+                <span class="diff-card-sub">Da Cidade à Fazenda</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Estruturamos desde padrões residenciais em áreas urbanas até extensões de rede, postes e transformadores em propriedades rurais.
+            </p>
+          </article>
+
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Alteração de Carga</h3>
+                <span class="diff-card-sub">Aumento &amp; Redimensionamento</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Vai instalar máquinas, irrigação, climatização ou energia solar? Dimensionamos a nova carga e adequamos sua entrada sem quedas de energia.
+            </p>
+          </article>
+
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M16 3H21V8M21 3L14 10M8 21H3V16M3 21L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Troca de Titularidade</h3>
+                <span class="diff-card-sub">Sem Filas e Sem Erros</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Transferência rápida de conta de energia em compra, venda ou locação de imóveis residenciais, comerciais e rurais.
+            </p>
+          </article>
+
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12H15M9 16H13M7 4H17C18.1 4 19 4.9 19 6V20L16 18L13 20L10 18L7 20V6C7 4.9 7.9 4 7 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Zero Reprovações</h3>
+                <span class="diff-card-sub">Acompanhamento Completo</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Conferimos cada detalhe técnico e documental antes da vistoria da CEMIG, evitando notificações, retrabalho e gastos duplicados.
+            </p>
+          </article>
+
+          <article class="diff-card reveal-up">
+            <div class="diff-card-top">
+              <div class="diff-icon-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 15C21 16.1 20.1 17 19 17H7L3 21V5C3 3.9 3.9 3 5 3H19C20.1 3 21 3.9 21 5V15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="diff-card-title">Atendimento Humano</h3>
+                <span class="diff-card-sub">WhatsApp Direto (37) 99819-9744</span>
+              </div>
+            </div>
+            <p class="diff-card-desc">
+              Nada de robôs que não resolvem. Você acompanha cada etapa da sua solicitação diretamente com nossa equipe técnica.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: PROCESS TIMELINE & TESTIMONIALS CAROUSEL
+         =================================================================== -->
+    <section id="depoimentos" class="testimonials-section">
+      <div class="container">
+        <!-- 3-Step Execution Flow -->
+        <div class="process-strip reveal-up">
+          <div class="process-step">
+            <span class="step-tag">PASSO 01</span>
+            <h3>Análise Rápida no WhatsApp</h3>
+            <p>Você envia o endereço ou localização e o serviço desejado. Avaliamos o padrão ideal na hora.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-tag">PASSO 02</span>
+            <h3>Projeto, Padrão &amp; Protocolo</h3>
+            <p>Preparamos documentação, ART/projeto quando necessário e protocolamos tudo dentro das exigências CEMIG.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-tag">PASSO 03</span>
+            <h3>Vistoria &amp; Energia Ligada</h3>
+            <p>Acompanhamos até a aprovação final e a ligação definitiva da sua energia urbana ou rural.</p>
+          </div>
+        </div>
+
+        <!-- Testimonials Slider (Mirrors Reference Dark Quote Cards + Arrow Controls) -->
+        <div class="testimonials-header reveal-up">
+          <div>
+            <span class="sim-eyebrow">CONFIANÇA COMPROVADA</span>
+            <h2 class="section-heading-sm">Quem ligou energia com a <span>EletroTurbo</span></h2>
+          </div>
+          <div class="slider-controls">
+            <button id="prev-testimonial" class="slider-arrow" aria-label="Depoimento anterior">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 4L6 9L11 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button id="next-testimonial" class="slider-arrow" aria-label="Próximo depoimento">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonials-track-wrap reveal-up">
+          <div id="testimonials-track" class="testimonials-track">
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar">RM</div>
+                <div>
+                  <h4>Rafael Mendes</h4>
+                  <span>Propriedade Rural • Ligação Nova</span>
+                </div>
+                <span class="quote-icon" aria-hidden="true">“</span>
+              </div>
+              <p>
+                Tentei resolver a ligação da minha chácara sozinho por meses e sempre barrava em detalhe técnico. A EletroTurbo assumiu tudo, orientou o padrão rural e a CEMIG ligou na primeira vistoria.
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar">CS</div>
+                <div>
+                  <h4>Camila Souza</h4>
+                  <span>Comércio Urbano • Alteração de Carga</span>
+                </div>
+                <span class="quote-icon" aria-hidden="true">“</span>
+              </div>
+              <p>
+                Precisávamos mudar o ponto comercial para trifásico com urgência para instalar novos equipamentos. Atendimento muito transparente no WhatsApp e entrega impecável.
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="testimonial-avatar">LF</div>
+                <div>
+                  <h4>Lucas Ferreira</h4>
+                  <span>Residencial &amp; Obra • Titularidade e Ligação</span>
+                </div>
+                <span class="quote-icon" aria-hidden="true">“</span>
+              </div>
+              <p>
+                Fizemos a troca de titularidade e depois a alteração de carga de outro imóvel da família. Empresa extremamente profissional, evita muita perda de tempo.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Concise FAQ Accordion -->
+        <div class="faq-wrapper reveal-up">
+          <h3 class="faq-heading">Dúvidas Frequentes sobre Serviços CEMIG</h3>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Qual a diferença entre ligação nova urbana e ligação nova rural?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>A ligação urbana segue a norma ND-5.1 e normalmente conecta direto na rede de baixa tensão existente na rua. A ligação rural (ND-5.2) exige avaliação de distância da rede, queda de tensão, necessidade de extensão de rede ou transformador dedicado. Nós fazemos toda essa análise técnica para você.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Quando preciso solicitar alteração de carga?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Sempre que houver aumento expressivo de consumo — como instalação de ar-condicionado central, motores elétricos, bombas de irrigação, oficinas, carregadores veiculares ou mudança de monofásico para bifásico/trifásico — evitando desarmes constantes e garantindo segurança na instalação.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Como iniciar minha troca de titularidade ou ligação nova hoje?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-panel">
+                <p>Basta clicar em qualquer botão de WhatsApp nesta página ou usar o Simulador acima. Nossa equipe atende pelo número (37) 99819-9744, informa os documentos exatos do seu caso e dá andamento imediato ao processo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 9: DIAGONAL TILTED KINETIC MARQUEE
+         =================================================================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Ligação Nova Urbana</span><i>✦</i>
+        <span>Ligação Nova Rural</span><i>✦</i>
+        <span>Alteração de Carga</span><i>✦</i>
+        <span>Troca de Titularidade</span><i>✦</i>
+        <span>Credenciada CEMIG</span><i>✦</i>
+        <span>Padrão de Entrada</span><i>✦</i>
+        <span>Ligação Nova Urbana</span><i>✦</i>
+        <span>Ligação Nova Rural</span><i>✦</i>
+        <span>Alteração de Carga</span><i>✦</i>
+        <span>Troca de Titularidade</span><i>✦</i>
+        <span>Credenciada CEMIG</span><i>✦</i>
+        <span>Padrão de Entrada</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 10: FINAL CTA ("FALE CONOSCO HOJE!") + CUTOUT SPECIALIST
+         =================================================================== -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="final-cta-grid reveal-up">
+          <div class="final-cta-copy">
+            <h2 class="final-cta-title">Fale Conosco Hoje!</h2>
+            <p class="final-cta-desc">
+              Pronto para ligar sua nova energia urbana ou rural, aumentar sua carga ou transferir a titularidade sem complicações? Digite seu nome ou serviço abaixo e chame nossa equipe diretamente no WhatsApp.
+            </p>
+            <form id="quick-wa-form" class="quick-wa-form">
+              <input id="quick-wa-input" type="text" placeholder="Seu nome e cidade (ex: João • Rural)" aria-label="Seu nome e serviço desejado" />
+              <button type="submit" class="btn-crimson">
+                Chamar no WhatsApp
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+            <div class="quick-wa-meta">
+              <span>WhatsApp Oficial:</span>
+              <a href="https://wa.me/5537998199744" target="_blank" rel="noopener noreferrer">(37) 99819-9744</a>
+            </div>
+          </div>
+
+          <div class="final-cta-visual">
+            <div class="cta-specialist-glow" aria-hidden="true"></div>
+            <img src="assets/images/cta-specialist.jpg" alt="Especialista de atendimento técnico EletroTurbo" class="cta-specialist-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SECTION 11: VIBRANT CRIMSON ROUNDED AGENCY FOOTER
+       ===================================================================== -->
+  <footer class="crimson-footer-wrap">
+    <div class="container">
+      <div class="crimson-footer-card reveal-up">
+        <div class="footer-top-grid">
+          <div class="footer-brand-col">
+            <div class="footer-logo-pill">
+              <img src="assets/logo-eletroturbo.png" alt="EletroTurbo Credenciada CEMIG" class="footer-logo-img" />
+            </div>
+            <p class="footer-brand-text">
+              Empresa credenciada CEMIG especializada em descomplicar ligações de energia nova urbana e rural, alterações de carga e trocas de titularidade com excelência técnica.
+            </p>
+            <a href="https://wa.me/5537998199744" target="_blank" rel="noopener noreferrer" class="footer-phone-badge">
+              <span>WhatsApp Direto:</span>
+              <strong>(37) 99819-9744</strong>
+            </a>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Navegação</h4>
+            <ul>
+              <li><a href="#topo">Início</a></li>
+              <li><a href="#sobre">Sobre a EletroTurbo</a></li>
+              <li><a href="#servicos">Nossos Serviços</a></li>
+              <li><a href="#simulador">Simulador CEMIG</a></li>
+              <li><a href="#diferenciais">Diferenciais</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Serviços CEMIG</h4>
+            <ul>
+              <li><a href="#servicos" data-jump-service="urbana">Ligação Nova Urbana</a></li>
+              <li><a href="#servicos" data-jump-service="rural">Ligação Nova Rural</a></li>
+              <li><a href="#servicos" data-jump-service="carga">Alteração de Carga</a></li>
+              <li><a href="#servicos" data-jump-service="titularidade">Troca de Titularidade</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-newsletter-col">
+            <h4>Atendimento Expresso</h4>
+            <p>Informe seu WhatsApp ou dúvida e abra sua conversa com nossa engenharia credenciada.</p>
+            <form id="footer-wa-form" class="footer-wa-form">
+              <input id="footer-wa-input" type="text" placeholder="Ex: Quero orçamento de padrão rural" aria-label="Sua mensagem rápida" />
+              <button type="submit">Enviar via WhatsApp</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <p>© <span id="current-year">2026</span> EletroTurbo — Credenciada CEMIG. Todos os direitos reservados.</p>
+          <p class="footer-legal-note">Atendimento Urbano &amp; Rural • (37) 99819-9744</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Persistent WhatsApp Concierge -->
+  <a href="https://wa.me/5537998199744?text=Ol%C3%A1%20EletroTurbo!%20Vim%20pelo%20site%20e%20preciso%20de%20atendimento%20CEMIG." target="_blank" rel="noopener noreferrer" class="floating-wa-btn" aria-label="Conversar no WhatsApp (37) 99819-9744">
+    <span class="floating-wa-ring" aria-hidden="true"></span>
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.011c0 1.76.46 3.48 1.335 4.996L2 22l5.115-1.34a9.97 9.97 0 004.916 1.298h.004c5.52 0 10.01-4.49 10.01-10.011C22.045 6.49 17.555 2 12.031 2zm5.826 14.23c-.246.693-1.43 1.326-1.978 1.404-.495.071-1.124.101-1.815-.118-.419-.133-.957-.31-1.646-.608-2.895-1.25-4.787-4.171-4.932-4.365-.145-.193-1.178-1.568-1.178-2.991 0-1.422.746-2.121 1.01-2.411.265-.289.578-.362.771-.362.193 0 .386.002.555.01.178.009.417-.068.653.498.246.59.836 2.038.91 2.183.072.145.12.313.024.506-.096.193-.145.313-.29.482-.144.169-.304.377-.434.506-.145.145-.296.302-.127.591.169.289.75 1.238 1.611 2.005 1.107.988 2.04 1.295 2.33 1.44.289.145.458.12.627-.073.169-.193.723-.843.916-1.132.193-.29.386-.241.651-.145.265.097 1.688.796 1.977.941.289.145.482.217.554.337.072.121.072.699-.174 1.392z"/></svg>
+    <span class="floating-wa-tooltip">Falar com Credenciada CEMIG</span>
+  </a>
+
+  <!-- GSAP & ScrollTrigger for R$ 20k-tier Fluid Choreography -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
